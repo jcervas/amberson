@@ -1,0 +1,18 @@
+OpaVote Election Results (https://opavote.com/)
+
+Amberson Towers May 2026 Bylaws Vote
+
+There are 2 candidates competing for 1 seats. The number of voters is 651271
+and there were 643737 valid votes and 7534 empty votes.
+
+Counting votes using Plurality/FPTP/SNTV.
+
+    Candidate |  Count
+======================
+Change bylaws | 599885
+Do not change |  43852
+    Exhausted |      0
+
+
+
+Winner is Change bylaws.
